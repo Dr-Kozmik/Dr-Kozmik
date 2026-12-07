@@ -40,3 +40,5 @@ Kod yazıyor, afiş çiziyor, roket ve makine tasarlıyorum. Üç ayrı iş gibi
 **Mühendislik:** roket, ROV ve makine tasarımı
 
 <sub>Projelerimin bir kısmı kapalı kaynak; ayrıntılar ve vaka çalışmaları <a href="https://koraycalap.com">koraycalap.com</a>'da.</sub>
+
+<!-- profil: 2026-12-07 -->
