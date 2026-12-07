@@ -1,18 +1,8 @@
-<a href="https://koraycalap.com">
-  <img src="assets/banner.svg" alt="Koray Çalap: yazılım, grafik tasarım, makine mühendisliği" width="100%">
-</a>
-
-<p align="center">
-  <a href="https://koraycalap.com/tr/kod"><b>KOD</b></a> &nbsp;/&nbsp;
-  <a href="https://koraycalap.com/tr/tasarim"><b>TASARIM</b></a> &nbsp;/&nbsp;
-  <a href="https://koraycalap.com/tr/muhendislik"><b>MÜHENDİSLİK</b></a> &nbsp;/&nbsp;
-  <a href="https://koraycalap.com/tr/notlar"><b>NOTLAR</b></a> &nbsp;/&nbsp;
-  <a href="https://koraycalap.com"><b>koraycalap.com</b></a>
-</p>
+<img src="assets/banner.svg" alt="Koray Çalap: yazılım, tasarım, makine mühendisliği" width="100%">
 
 ### Merhaba, ben Koray.
 
-Kod yazıyor, afiş çiziyor, roket ve makine tasarlıyorum. Üç ayrı iş gibi görünen şey aslında tek bir el: fikri önce ekranda kurar, sonra gerçeğe dönüştürürüm. Akdeniz Üniversitesi, Antalya. Proje ve Mühendislik Topluluğu (PMT) ve Teknofest takımlarında yazılım ve tasarım tarafındayım.
+Kod yazıyor, arayüz ve afiş tasarlıyor, roket ve makine çiziyorum. Üç ayrı iş gibi görünen şey aslında tek bir el: fikri önce ekranda kurar, sonra gerçeğe dönüştürürüm. Akdeniz Üniversitesi, Antalya. Proje ve Mühendislik Topluluğu (PMT) ve Teknofest takımlarında yazılım ve tasarım tarafındayım.
 
 ### ▍Seçili işler
 
@@ -22,8 +12,8 @@ Kod yazıyor, afiş çiziyor, roket ve makine tasarlıyorum. Üç ayrı iş gibi
     <td width="50%"><a href="https://github.com/Dr-Kozmik/MedMagic"><img src="assets/medmagic.svg" alt="MedMagic: kalıcı hafızası olan kişisel AI asistanı"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://koraycalap.com"><img src="assets/pmt.svg" alt="PMT Website: Proje ve Mühendislik Topluluğu'nun resmî sitesi"></a></td>
-    <td width="50%"><a href="https://koraycalap.com"><img src="assets/site.svg" alt="koraycalap.com: kişisel site"></a></td>
+    <td width="50%"><img src="assets/pmt.svg" alt="PMT Website: Proje ve Mühendislik Topluluğu'nun resmî sitesi"></td>
+    <td width="50%"><a href="https://github.com/Dr-Kozmik/PdaNet-CachyOS"><img src="assets/pdanet.svg" alt="PdaNet-CachyOS: telefondan USB ile interneti CachyOS'a bağlayan kurulum betiği"></a></td>
   </tr>
 </table>
 
@@ -31,14 +21,10 @@ Kod yazıyor, afiş çiziyor, roket ve makine tasarlıyorum. Üç ayrı iş gibi
 
 - **kampüs.**'ü Akdeniz Üniversitesi'nde pilota hazırlıyorum: ilan, teklif, gerçek zamanlı sohbet, forum ve moderasyon hazır.
 - **MedMagic**'in sohbetine yeni yetenekler ekliyorum.
-- **koraycalap.com**'un yeni temasını (Mavi Dalga) tamamlıyorum.
+- Kişisel sitemi baştan tasarlıyorum, yakında burada.
 
 ### ▍Alet çantası
 
 **Kod:** TypeScript · Next.js · React · React Native · NestJS · Python · PostgreSQL · Prisma · Docker<br>
 **Tasarım:** afiş, editoryal ve arayüz tasarımı<br>
 **Mühendislik:** roket, ROV ve makine tasarımı
-
-<sub>Projelerimin bir kısmı kapalı kaynak; ayrıntılar ve vaka çalışmaları <a href="https://koraycalap.com">koraycalap.com</a>'da.</sub>
-
-<!-- profil: 2026-12-07 -->
