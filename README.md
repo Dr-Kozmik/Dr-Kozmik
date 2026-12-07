@@ -10,12 +10,17 @@
 
 ## 👋 Hakkımda
 
-Kod yazan, tasarım yapan bir **makine mühendisi** adayıyım. Akdeniz Üniversitesi, Antalya. Fikri önce ekranda kurmayı, sonra gerçeğe dönüştürmeyi seviyorum: web ve mobil uygulamalardan roket ve ROV takımlarına kadar.
+> *"Bilim insanları dünyayı olduğu gibi inceler; mühendisler hiç var olmamış bir dünya yaratır."*
+> — Theodore von Kármán
 
-- ⚙️ **Proje ve Mühendislik Topluluğu (PMT)**: topluluğun web sitesi ve içerik araçları
+**Makine mühendisliği** okuyan, kod yazan ve tasarım yapan biriyim; Akdeniz Üniversitesi, Antalya 🇹🇷. Fikri önce ekranda kurup sonra gerçeğe dönüştürmeyi seviyorum: **web ve mobil uygulamalar**, **AI araçları** ve **roket / ROV** takımları arasında gidip geliyorum.
+
+- ⚙️ **Proje ve Mühendislik Topluluğu (PMT)**: topluluğun web sitesi ve içerik stüdyosu
 - 🚀 **Teknofest** takımlarında yazılım ve dokümantasyon (Çelebi, ISAS ROV)
-- 🔭 Şu an: **kampüs.** (üniversite ikinci el platformu) ve **MedMagic** (kişisel AI asistanı)
-- 💬 Konuşabileceğimiz konular: full-stack geliştirme, AI ajanları, arayüz tasarımı, mühendislik projeleri
+- 🎓 Geliştirici: [kampüs.](https://github.com/Dr-Kozmik/ikinci-el-ilan), üniversite öğrencileri için ikinci el platformu
+- 🔭 Şu an üzerinde çalıştıklarım: **kampüs.** pilotu ve **MedMagic**
+- 💬 Bana sor: full-stack geliştirme, AI ajanları, arayüz tasarımı, mühendislik projeleri
+- 📫 Ulaş: [LinkedIn](https://tr.linkedin.com/in/koray-%C3%A7alap-833994299)
 
 ---
 
@@ -26,6 +31,7 @@ Kod yazan, tasarım yapan bir **makine mühendisi** adayıyım. Akdeniz Ünivers
 | 🎓 [kampüs.](https://github.com/Dr-Kozmik/ikinci-el-ilan) | Üniversite öğrencileri için ikinci el ilan, teklif ve gerçek zamanlı sohbet platformu · Next.js, PostgreSQL, Playwright |
 | 🧠 [MedMagic](https://github.com/Dr-Kozmik/MedMagic) | Kalıcı hafızası olan kişisel AI asistanı: sohbet, görevler, bilgi kütüphanesi, ajanlar · NestJS, pgvector, BullMQ |
 | ⚙️ PMT Website | Proje ve Mühendislik Topluluğu'nun resmî sitesi, proje vitrini ve arşivi · Next.js, TypeScript |
+| 👥 Celebi | Notlar, gerçek zamanlı sohbet ve kanban içeren çok kiracılı ekip platformu · Next.js |
 | 📶 [PdaNet-CachyOS](https://github.com/Dr-Kozmik/PdaNet-CachyOS) | Telefonun internetini USB ile CachyOS'a bağlayan kurulum betiği · Shell |
 
 > 📦 Diğerleri → [tüm repolar](https://github.com/Dr-Kozmik?tab=repositories)
@@ -49,6 +55,23 @@ Kod yazan, tasarım yapan bir **makine mühendisi** adayıyım. Akdeniz Ünivers
 
 ---
 
+## 📊 GitHub İstatistikleri
+
 <div align="center">
-<sub>Antalya'dan · kod, tasarım ve mühendislik</sub>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Dr-Kozmik&theme=dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=FF8A3D&icon_color=FF8A3D&text_color=ffffff" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Dr-Kozmik&theme=dark&hide_border=true&background=0d1117&ring=FF8A3D&fire=FF8A3D&currStreakLabel=FF8A3D" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dr-Kozmik&theme=dark&hide_border=true&layout=compact&bg_color=0d1117&title_color=FF8A3D&text_color=ffffff&langs_count=8" height="150"/>
+
+</div>
+
+---
+
+<div align="center">
+
+[![Visit Count](https://visitcount.itsvg.in/api?id=Dr-Kozmik&icon=0&color=6)](https://visitcount.itsvg.in)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A3D,50:7a3b14,100:0d1117&height=100&section=footer" width="100%"/>
+
 </div>
