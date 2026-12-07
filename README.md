@@ -91,10 +91,13 @@
 
 ![Figma](https://img.shields.io/badge/figma-0d1117?style=for-the-badge&logo=figma&logoColor=2BB8C9)
 ![Adobe Illustrator](https://img.shields.io/badge/adobe_illustrator-0d1117?style=for-the-badge&logo=adobeillustrator&logoColor=2BB8C9)
+![Canva](https://img.shields.io/badge/canva-0d1117?style=for-the-badge&logo=canva&logoColor=2BB8C9)
+
+**Video Düzenleme**
+
 ![Adobe After Effects](https://img.shields.io/badge/adobe_after_effects-0d1117?style=for-the-badge&logo=adobeaftereffects&logoColor=2BB8C9)
 ![Adobe Premiere Pro](https://img.shields.io/badge/adobe_premiere_pro-0d1117?style=for-the-badge&logo=adobepremierepro&logoColor=2BB8C9)
 ![CapCut](https://img.shields.io/badge/capcut-0d1117?style=for-the-badge&logo=capcut&logoColor=2BB8C9)
-![Canva](https://img.shields.io/badge/canva-0d1117?style=for-the-badge&logo=canva&logoColor=2BB8C9)
 
 ---
 
