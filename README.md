@@ -91,7 +91,7 @@
 
 ![Figma](https://img.shields.io/badge/figma-0d1117?style=for-the-badge&logo=figma&logoColor=2BB8C9)
 ![Adobe Illustrator](https://img.shields.io/badge/adobe_illustrator-0d1117?style=for-the-badge&logo=adobeillustrator&logoColor=2BB8C9)
-![Adobe Photoshop](https://img.shields.io/badge/adobe_photoshop-0d1117?style=for-the-badge&logo=adobephotoshop&logoColor=2BB8C9)
+![Adobe After Effects](https://img.shields.io/badge/adobe_after_effects-0d1117?style=for-the-badge&logo=adobeaftereffects&logoColor=2BB8C9)
 ![Canva](https://img.shields.io/badge/canva-0d1117?style=for-the-badge&logo=canva&logoColor=2BB8C9)
 
 ---
