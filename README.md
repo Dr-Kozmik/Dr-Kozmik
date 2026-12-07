@@ -70,6 +70,8 @@
 
 ## 🛠️ Teknolojiler
 
+**Kod**
+
 ![TypeScript](https://img.shields.io/badge/typescript-0d1117?style=for-the-badge&logo=typescript&logoColor=2BB8C9)
 ![JavaScript](https://img.shields.io/badge/javascript-0d1117?style=for-the-badge&logo=javascript&logoColor=2BB8C9)
 ![Python](https://img.shields.io/badge/python-0d1117?style=for-the-badge&logo=python&logoColor=2BB8C9)
@@ -83,6 +85,13 @@
 ![Docker](https://img.shields.io/badge/docker-0d1117?style=for-the-badge&logo=docker&logoColor=2BB8C9)
 ![Linux](https://img.shields.io/badge/linux-0d1117?style=for-the-badge&logo=linux&logoColor=2BB8C9)
 ![NVIDIA Jetson](https://img.shields.io/badge/jetson-0d1117?style=for-the-badge&logo=nvidia&logoColor=2BB8C9)
+
+
+**Tasarım**
+
+![Figma](https://img.shields.io/badge/figma-0d1117?style=for-the-badge&logo=figma&logoColor=2BB8C9)
+![Adobe Illustrator](https://img.shields.io/badge/adobe_illustrator-0d1117?style=for-the-badge&logo=adobeillustrator&logoColor=2BB8C9)
+![Adobe Photoshop](https://img.shields.io/badge/adobe_photoshop-0d1117?style=for-the-badge&logo=adobephotoshop&logoColor=2BB8C9)
 ![Canva](https://img.shields.io/badge/canva-0d1117?style=for-the-badge&logo=canva&logoColor=2BB8C9)
 
 ---
