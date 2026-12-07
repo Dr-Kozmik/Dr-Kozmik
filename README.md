@@ -2,7 +2,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://tr.linkedin.com/in/koray-%C3%A7alap-833994299)
 [![PMT ÇELEBİ](https://img.shields.io/badge/🌐_pmtcelebi.com-0d1117?style=flat)](https://pmtcelebi.com)
-[![ISAS ROV](https://img.shields.io/badge/ISAS_ROV-isas--rov-2BB8C9?logo=github&logoColor=white&labelColor=0C2D5E)](https://github.com/isas-rov)
 [![PMT](https://img.shields.io/badge/PMT-Proje_ve_Mühendislik_Topluluğu-F0368C?style=flat&labelColor=0C2D5E)](https://github.com/PMT-SOCIAL-MEDIA)
 
 </div>
@@ -16,28 +15,45 @@
 
 **Akdeniz Üniversitesi Makine Mühendisliği** öğrencisiyim; Antalya 🇹🇷. Makine, yazılım ve elektroniğin birlikte çalıştığı sistemleri seviyorum. Hedefim **robotik ve otonom sistemlerde Ar-Ge**. Bu arada web, mobil ve AI araçları geliştiriyorum.
 
-- 🌊 **ÇELEBİ** teknoloji takımlarında yönetim ve **İnsansız Sualtı Sistemleri** takım kaptanı ([ÇELEBİ-UMMAN](https://github.com/isas-rov), TEKNOFEST)
+- 🌊 **ÇELEBİ** teknoloji takımlarında yönetim ve **İnsansız Sualtı Sistemleri** takım kaptanı (ÇELEBİ-UMMAN, TEKNOFEST)
 - ⚙️ **Proje ve Mühendislik Topluluğu (PMT)**: dijital altyapı, topluluk sitesi, başvuru akışları, tanıtım ve organizasyon
 - 🎓 Geliştirici: [kampüs.](https://github.com/Dr-Kozmik/ikinci-el-ilan), üniversite öğrencileri için ikinci el platformu
 - 🔭 Şu an üzerinde çalıştıklarım: **kampüs.** pilotu, **MedMagic** ve sualtı aracının yazılımı
-- 💬 Bana sor: full-stack geliştirme, AI ajanları, ROV yazılımı, ekip ve topluluk yönetimi
+- 💬 Bana sor: web ve mobil geliştirme, AI ajanları, ROV yazılımı, ekip ve topluluk yönetimi
 - 📫 Ulaş: [LinkedIn](https://tr.linkedin.com/in/koray-%C3%A7alap-833994299)
 
 ---
 
 ## 🚀 Öne Çıkan Projeler
 
+### 🌐 Web
+
 | Proje | Açıklama |
 |---|---|
-| 🌊 [isas-software](https://github.com/isas-rov/isas-software) | ÇELEBİ-UMMAN sualtı aracının yazılımı: algılama, kontrol, haberleşme ve Jetson araçları |
-| 📘 [isas-docs](https://github.com/isas-rov/isas-docs) | ÇELEBİ-UMMAN sistem mimarisi, Jetson rehberleri, test kayıtları ve yarışma dokümantasyonu |
-| 🎓 [kampüs.](https://github.com/Dr-Kozmik/ikinci-el-ilan) | Üniversite öğrencileri için ikinci el ilan, teklif ve gerçek zamanlı sohbet platformu · Next.js, PostgreSQL, Playwright |
-| 🧠 [MedMagic](https://github.com/Dr-Kozmik/MedMagic) | Kalıcı hafızası olan kişisel AI asistanı: sohbet, görevler, bilgi kütüphanesi, ajanlar · NestJS, pgvector, BullMQ |
-| ⚙️ PMT Website | Proje ve Mühendislik Topluluğu'nun resmî sitesi, proje vitrini ve arşivi · Next.js, TypeScript |
-| 👥 Celebi | Notlar, gerçek zamanlı sohbet ve kanban içeren çok kiracılı ekip platformu · Next.js |
-| 📶 [PdaNet-CachyOS](https://github.com/Dr-Kozmik/PdaNet-CachyOS) | Telefonun internetini USB ile CachyOS'a bağlayan kurulum betiği · Shell |
+| 🎓 [kampüs.](https://github.com/Dr-Kozmik/ikinci-el-ilan) | Üniversite öğrencileri için ikinci el ilan, teklif ve gerçek zamanlı sohbet platformu; forum ve moderasyon paneliyle · Next.js, PostgreSQL, Prisma, Playwright |
+| 🧠 [MedMagic](https://github.com/Dr-Kozmik/MedMagic) | Kalıcı hafızası olan kişisel AI asistanı: sohbet, görevler, bilgi kütüphanesi, ajanlar · Next.js, NestJS, pgvector, BullMQ |
+| ⚙️ PMT Website 🔒 | Proje ve Mühendislik Topluluğu'nun resmî sitesi: proje vitrini, üye başvurusu ve QR akışları · Next.js, TypeScript |
+| 🎬 ÇELEBİ Media Studio 🔒 | Takımın küçük medya ekibi için içerik planlama ve yayın stüdyosu · Next.js, TypeScript |
+| 👥 Celebi Takım Platformu 🔒 | Notlar, gerçek zamanlı sohbet, kanban ve üye yönetimi içeren çok kiracılı ekip platformu · Next.js, Prisma |
+| 🍽️ Multi-Restoran 🔒 | Birden çok restoran markası için siteler ve ortak yönetim paneli; tek monorepo, Coolify'da yayın · Turborepo, Next.js, Prisma |
+| 📚 StudyHub 🔒 | Ders klasörleri, sınav takvimi ve Markdown notlarıyla kişisel akademik çalışma alanı · Next.js |
 
-> 📦 Diğerleri → [tüm repolar](https://github.com/Dr-Kozmik?tab=repositories) · takım çalışmaları → [isas-rov](https://github.com/isas-rov)
+### 📱 Mobil
+
+| Proje | Açıklama |
+|---|---|
+| 🌙 Flowly 🔒 | Namaz vakitleri, zikirmatik, Kur'an ve AI sohbet asistanı içeren mobil uygulama · Expo, React Native, NativeWind |
+| ☕ [Kahve-App](https://github.com/Dr-Kozmik/Kahve-App) | Kahve menüsü, ürün detayı ve sepet akışı olan sipariş uygulaması · Expo Router, NativeWind |
+| ✅ [Expo-Supabase To-Do](https://github.com/Dr-Kozmik/Expo-Supabase-To-Do-App-Project) | Supabase arka uçlu yapılacaklar uygulaması · Expo, Supabase |
+
+### 🧰 Araçlar
+
+| Proje | Açıklama |
+|---|---|
+| 📶 [PdaNet-CachyOS](https://github.com/Dr-Kozmik/PdaNet-CachyOS) | Telefonun internetini USB ile CachyOS'a bağlayan kurulum betiği · Shell |
+| 🤝 Sponsor Bot 🔒 | Takım için bölgeye ve sektöre göre potansiyel sponsor bulan, tarayıp listeleyen bot · Python, Next.js, Supabase |
+
+> 🔒 kapalı kaynak · 📦 Diğerleri → [tüm repolar](https://github.com/Dr-Kozmik?tab=repositories)
 
 ---
 
