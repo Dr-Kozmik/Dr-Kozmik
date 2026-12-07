@@ -1,30 +1,54 @@
-<img src="assets/banner.svg" alt="Koray Çalap: yazılım, tasarım, makine mühendisliği" width="100%">
+<div align="center">
 
-### Merhaba, ben Koray.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://tr.linkedin.com/in/koray-%C3%A7alap-833994299)
+![Akdeniz Üniversitesi](https://img.shields.io/badge/📍_Akdeniz_Üniversitesi-0d1117?style=flat)
+[![PMT](https://img.shields.io/badge/PMT-Proje_ve_Mühendislik_Topluluğu-FF8A3D?style=flat&labelColor=0d1117)](https://github.com/PMT-SOCIAL-MEDIA)
 
-Kod yazıyor, arayüz ve afiş tasarlıyor, roket ve makine çiziyorum. Üç ayrı iş gibi görünen şey aslında tek bir el: fikri önce ekranda kurar, sonra gerçeğe dönüştürürüm. Akdeniz Üniversitesi, Antalya. Proje ve Mühendislik Topluluğu (PMT) ve Teknofest takımlarında yazılım ve tasarım tarafındayım.
+</div>
 
-### ▍Seçili işler
+---
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/Dr-Kozmik/ikinci-el-ilan"><img src="assets/kampus.svg" alt="kampüs.: üniversite öğrencileri için ikinci el ilan, teklif ve sohbet platformu"></a></td>
-    <td width="50%"><a href="https://github.com/Dr-Kozmik/MedMagic"><img src="assets/medmagic.svg" alt="MedMagic: kalıcı hafızası olan kişisel AI asistanı"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/pmt.svg" alt="PMT Website: Proje ve Mühendislik Topluluğu'nun resmî sitesi"></td>
-    <td width="50%"><a href="https://github.com/Dr-Kozmik/PdaNet-CachyOS"><img src="assets/pdanet.svg" alt="PdaNet-CachyOS: telefondan USB ile interneti CachyOS'a bağlayan kurulum betiği"></a></td>
-  </tr>
-</table>
+## 👋 Hakkımda
 
-### ▍Şu an
+Kod yazan, tasarım yapan bir **makine mühendisi** adayıyım. Akdeniz Üniversitesi, Antalya. Fikri önce ekranda kurmayı, sonra gerçeğe dönüştürmeyi seviyorum: web ve mobil uygulamalardan roket ve ROV takımlarına kadar.
 
-- **kampüs.**'ü Akdeniz Üniversitesi'nde pilota hazırlıyorum: ilan, teklif, gerçek zamanlı sohbet, forum ve moderasyon hazır.
-- **MedMagic**'in sohbetine yeni yetenekler ekliyorum.
-- Kişisel sitemi baştan tasarlıyorum, yakında burada.
+- ⚙️ **Proje ve Mühendislik Topluluğu (PMT)**: topluluğun web sitesi ve içerik araçları
+- 🚀 **Teknofest** takımlarında yazılım ve dokümantasyon (Çelebi, ISAS ROV)
+- 🔭 Şu an: **kampüs.** (üniversite ikinci el platformu) ve **MedMagic** (kişisel AI asistanı)
+- 💬 Konuşabileceğimiz konular: full-stack geliştirme, AI ajanları, arayüz tasarımı, mühendislik projeleri
 
-### ▍Alet çantası
+---
 
-**Kod:** TypeScript · Next.js · React · React Native · NestJS · Python · PostgreSQL · Prisma · Docker<br>
-**Tasarım:** afiş, editoryal ve arayüz tasarımı<br>
-**Mühendislik:** roket, ROV ve makine tasarımı
+## 🚀 Öne Çıkan Projeler
+
+| Proje | Açıklama |
+|---|---|
+| 🎓 [kampüs.](https://github.com/Dr-Kozmik/ikinci-el-ilan) | Üniversite öğrencileri için ikinci el ilan, teklif ve gerçek zamanlı sohbet platformu · Next.js, PostgreSQL, Playwright |
+| 🧠 [MedMagic](https://github.com/Dr-Kozmik/MedMagic) | Kalıcı hafızası olan kişisel AI asistanı: sohbet, görevler, bilgi kütüphanesi, ajanlar · NestJS, pgvector, BullMQ |
+| ⚙️ PMT Website | Proje ve Mühendislik Topluluğu'nun resmî sitesi, proje vitrini ve arşivi · Next.js, TypeScript |
+| 📶 [PdaNet-CachyOS](https://github.com/Dr-Kozmik/PdaNet-CachyOS) | Telefonun internetini USB ile CachyOS'a bağlayan kurulum betiği · Shell |
+
+> 📦 Diğerleri → [tüm repolar](https://github.com/Dr-Kozmik?tab=repositories)
+
+---
+
+## 🛠️ Teknolojiler
+
+![TypeScript](https://img.shields.io/badge/typescript-0d1117?style=for-the-badge&logo=typescript&logoColor=FF8A3D)
+![JavaScript](https://img.shields.io/badge/javascript-0d1117?style=for-the-badge&logo=javascript&logoColor=FF8A3D)
+![Python](https://img.shields.io/badge/python-0d1117?style=for-the-badge&logo=python&logoColor=FF8A3D)
+![React](https://img.shields.io/badge/react-0d1117?style=for-the-badge&logo=react&logoColor=FF8A3D)
+![React Native](https://img.shields.io/badge/react_native-0d1117?style=for-the-badge&logo=react&logoColor=FF8A3D)
+![Next.js](https://img.shields.io/badge/next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=FF8A3D)
+![NestJS](https://img.shields.io/badge/nestjs-0d1117?style=for-the-badge&logo=nestjs&logoColor=FF8A3D)
+![PostgreSQL](https://img.shields.io/badge/postgresql-0d1117?style=for-the-badge&logo=postgresql&logoColor=FF8A3D)
+![Prisma](https://img.shields.io/badge/prisma-0d1117?style=for-the-badge&logo=prisma&logoColor=FF8A3D)
+![Supabase](https://img.shields.io/badge/supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=FF8A3D)
+![Docker](https://img.shields.io/badge/docker-0d1117?style=for-the-badge&logo=docker&logoColor=FF8A3D)
+![Linux](https://img.shields.io/badge/linux-0d1117?style=for-the-badge&logo=linux&logoColor=FF8A3D)
+
+---
+
+<div align="center">
+<sub>Antalya'dan · kod, tasarım ve mühendislik</sub>
+</div>
