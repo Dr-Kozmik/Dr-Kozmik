@@ -18,7 +18,8 @@
 - 🌊 **ÇELEBİ** teknoloji takımlarında yönetim ve **İnsansız Sualtı Sistemleri** takım kaptanı (ÇELEBİ-UMMAN, TEKNOFEST)
 - ⚙️ **Proje ve Mühendislik Topluluğu (PMT)**: dijital altyapı, topluluk sitesi, başvuru akışları, tanıtım ve organizasyon
 - 🎓 Geliştirici: [kampüs.](https://github.com/Dr-Kozmik/ikinci-el-ilan), üniversite öğrencileri için ikinci el platformu
-- 🔭 Şu an üzerinde çalıştıklarım: **kampüs.** pilotu, **MedMagic** ve sualtı aracının yazılımı
+- 🏭 Geliştirici: [SanayiHub (SİMBİO₂)](https://github.com/Dr-Kozmik/SanayiHub), sanayi bölgelerinde kaynak, kapasite ve enerji paylaşımı için yapay zekâ destekli B2B platform
+- 🔭 Şu an üzerinde çalıştıklarım: **SanayiHub**, **kampüs.** pilotu, **MedMagic** ve sualtı aracının yazılımı
 - 💬 Bana sor: web ve mobil geliştirme, AI ajanları, ROV yazılımı, ekip ve topluluk yönetimi
 - 📫 Ulaş: [LinkedIn](https://tr.linkedin.com/in/koray-%C3%A7alap-833994299)
 
@@ -30,6 +31,7 @@
 
 | Proje | Açıklama |
 |---|---|
+| 🏭 [SanayiHub (SİMBİO₂)](https://github.com/Dr-Kozmik/SanayiHub) | Aynı sanayi bölgesindeki firmaları fazla stok, yan ürün, makine kapasitesi ve enerji konusunda buluşturan B2B platform. Antalya OSB için 2B/3B endüstriyel harita, yapay zekâ asistanı, kaynak pazarı, teklif ve lojistik akışı, enerji/karbon analizi ve aynı API'yi kullanan Expo mobil istemcisi · [canlı demo](https://sanayi.koraycalap.com) · Next.js, NestJS, Prisma, PostgreSQL, Expo |
 | 🎓 [kampüs.](https://github.com/Dr-Kozmik/ikinci-el-ilan) | Üniversite öğrencileri için ikinci el ilan, teklif ve gerçek zamanlı sohbet platformu; forum ve moderasyon paneliyle · Next.js, PostgreSQL, Prisma, Playwright |
 | 🧠 [MedMagic](https://github.com/Dr-Kozmik/MedMagic) | Kalıcı hafızası olan kişisel AI asistanı: sohbet, görevler, bilgi kütüphanesi, ajanlar · Next.js, NestJS, pgvector, BullMQ |
 | ⚙️ PMT Website 🔒 | Proje ve Mühendislik Topluluğu'nun resmî sitesi: proje vitrini, üye başvurusu ve QR akışları · Next.js, TypeScript |
